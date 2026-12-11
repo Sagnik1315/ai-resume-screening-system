@@ -1,0 +1,23 @@
+# Job Title: Python Developer – Fresher
+
+**Experience:** Freshers (0 years accepted)
+
+**Education:** B.Tech in any engineering discipline.
+
+## Required Skills
+- Python programming
+
+## Preferred Skills
+None.
+
+## Job Responsibilities
+- Write basic Python programs.
+- Develop and maintain Python applications.
+- Debug and test software.
+- Work with other developers on software projects.
+
+## Eligibility
+- B.Tech graduates are eligible.
+- Freshers are welcome.
+- No professional experience required.
+- No mandatory certifications.
